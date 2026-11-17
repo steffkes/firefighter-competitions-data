@@ -65,7 +65,7 @@ class CompetitionSpider(Spider):
             yield ResultItem(
                 date=self.race_date,
                 competition_id=self.competition_id,
-                type="MPA",
+                type="OPA",
                 duration=self.fixDuration(raw_duration),
                 names=[name],
                 category=category,

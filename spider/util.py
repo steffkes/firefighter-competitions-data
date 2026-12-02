@@ -4,6 +4,9 @@ import requests
 import re
 from functools import reduce
 import json
+import io
+import os
+from pathlib import Path
 
 
 class SlotItem(scrapy.Item):
@@ -140,6 +143,170 @@ class JsonLinesItemExporter(BaseJsonLinesItemExporter):
         )
 
 
+def warn(spider, message):
+    # shows up as an annotation on the GitHub Actions run
+    print("::warning title=%s::%s" % (spider.name, message), flush=True)
+    spider.logger.warning(message)
+
+
+def export(exporter_class, items):
+    buffer = io.BytesIO()
+    exporter = exporter_class(buffer, encoding="utf8")
+    exporter.start_exporting()
+    for item in items:
+        exporter.export_item(item)
+    exporter.finish_exporting()
+    return buffer.getvalue()
+
+
+def write_atomically(path, content):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_bytes(content)
+    os.replace(tmp, path)
+
+
+def read_json(path):
+    try:
+        return json.loads(path.read_text(encoding="utf8"))
+    except (OSError, ValueError):
+        return None
+
+
+class KeepLastGoodPipeline:
+    """
+    Writes data/participants/<ident>.json and data/results/<name>.jsonl at the
+    end of a run, but only replaces data that is already there when the run
+    went well: no request failed (a status listed in handle_httpstatus_list
+    is fine), nothing raised, and the run actually returned entries. Otherwise
+    the previous file is kept and a warning is printed. Slots are still
+    updated when only the participant list is affected.
+
+    To clear a list on purpose, delete its file by hand.
+    """
+
+    def open_spider(self, spider):
+        self.participants = []
+        self.slots = []
+        self.results = []
+
+    def process_item(self, item, spider):
+        if isinstance(item, ParticipantItem):
+            self.participants.append(item)
+        elif isinstance(item, SlotItem):
+            self.slots.append(item)
+        elif isinstance(item, ResultItem):
+            self.results.append(item)
+        return item
+
+    @staticmethod
+    def failures(spider):
+        stats = spider.crawler.stats
+        reasons = []
+
+        ignored = {
+            key.rsplit("/", 1)[1]: count
+            for key, count in stats.get_stats().items()
+            if key.startswith("httperror/response_ignored_status_count/")
+        }
+        if ignored:
+            reasons.append(
+                "HTTP "
+                + ", ".join("%s (%dx)" % item for item in sorted(ignored.items()))
+            )
+
+        failed = stats.get_value("retry/max_reached", 0)
+        if failed:
+            reasons.append("%d request(s) failed" % failed)
+
+        exceptions = sum(
+            count
+            for key, count in stats.get_stats().items()
+            if key.startswith("spider_exceptions/")
+        )
+        if exceptions:
+            reasons.append("%d exception(s) while parsing" % exceptions)
+
+        errors = stats.get_value("log_count/ERROR", 0)
+        if errors and not (failed or exceptions):
+            reasons.append("%d error(s) in the log" % errors)
+
+        return reasons
+
+    def close_spider(self, spider):
+        failures = self.failures(spider)
+        self.store_participants(spider, failures)
+        self.store_results(spider, failures)
+
+    def store_participants(self, spider, failures):
+        path = Path("data/participants/%s.json" % spider.ident)
+        previous = read_json(path)
+        previous_teams = (previous or {}).get("teams") or []
+
+        if not self.participants and not self.slots:
+            if previous_teams or (previous or {}).get("slots"):
+                warn(
+                    spider,
+                    "kept %s: no participants or slots returned%s"
+                    % (path, (" (%s)" % "; ".join(failures)) if failures else ""),
+                )
+            return
+
+        if self.participants and not failures:
+            write_atomically(
+                path, export(JsonItemExporter, self.participants + self.slots)
+            )
+            return
+
+        reason = "; ".join(failures) if failures else "no participants returned"
+
+        if not previous_teams:
+            # nothing to lose: first list, or a source with slots only
+            write_atomically(
+                path, export(JsonItemExporter, self.participants + self.slots)
+            )
+            if failures:
+                warn(spider, "wrote %s despite: %s" % (path, reason))
+            return
+
+        if not self.slots:
+            warn(spider, "kept %s: %s" % (path, reason))
+            return
+
+        # keep the last good teams but update the remaining slots
+        updated = json.loads(export(JsonItemExporter, self.slots))
+        data = dict(previous or {})
+        data.update(
+            {
+                "competition_id": spider.competition_id,
+                "slots": updated["slots"],
+                "count": (previous or {}).get("count", 0),
+                "teams": previous_teams,
+            }
+        )
+        write_atomically(
+            path,
+            (json.dumps(data, indent=2, ensure_ascii=False) + "\n").encode("utf8"),
+        )
+        warn(spider, "kept participants in %s, updated slots only: %s" % (path, reason))
+
+    def store_results(self, spider, failures):
+        path = Path("data/results/%s.jsonl" % spider.name)
+        has_previous = path.exists() and path.stat().st_size > 1
+
+        if self.results and (not failures or not has_previous):
+            # e.g. the participant list is gone after the race, keep going
+            write_atomically(path, export(JsonLinesItemExporter, self.results))
+            if failures:
+                warn(spider, "wrote %s despite: %s" % (path, "; ".join(failures)))
+        elif has_previous:
+            warn(
+                spider,
+                "kept %s: %s"
+                % (path, "; ".join(failures) if failures else "no results returned"),
+            )
+
+
 class Spider(scrapy.Spider):
     ranks = {"category": {}, "age_group": {}}
 
@@ -147,23 +314,10 @@ class Spider(scrapy.Spider):
         "DEFAULT_REQUEST_HEADERS": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36",
         },
-        "FEED_EXPORTERS": {
-            "starter": JsonItemExporter,
-            "results": JsonLinesItemExporter,
-        },
-        "FEEDS": {
-            "data/participants/%(ident)s.json": {
-                "format": "starter",
-                "encoding": "utf8",
-                "overwrite": True,
-                "item_classes": [ParticipantItem, SlotItem],
-            },
-            "data/results/%(name)s.jsonl": {
-                "format": "results",
-                "encoding": "utf8",
-                "overwrite": True,
-                "item_classes": [ResultItem],
-            },
+        # written by KeepLastGoodPipeline, which keeps the previous file when
+        # a run fails or comes back empty instead of overwriting it
+        "ITEM_PIPELINES": {
+            "util.KeepLastGoodPipeline": 300,
         },
         "EXTENSIONS": {
             "scrapy.extensions.telnet.TelnetConsole": None,

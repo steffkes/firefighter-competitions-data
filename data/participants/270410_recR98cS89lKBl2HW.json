@@ -2,11 +2,15 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 34
+      "amount": 32
     }
   ],
-  "count": 212,
+  "count": 222,
   "teams": [
+    [
+      "Adrian Lange",
+      "Anton Herbst"
+    ],
     [
       "Alexander Heise",
       "Sebastian Kautz"
@@ -26,6 +30,10 @@
     [
       "Andreas Bezikofer",
       "Markus Moser"
+    ],
+    [
+      "Andreas Engelhardt",
+      "Christian Rau"
     ],
     [
       "Andreas Mänz",
@@ -142,6 +150,14 @@
     [
       "Daniel Heil",
       "René Fäth"
+    ],
+    [
+      "Daniel Kraus",
+      "Tobias Junge"
+    ],
+    [
+      "Daniel Tischer",
+      "Leon Mittelsdorf"
     ],
     [
       "David Stilper",
@@ -322,6 +338,10 @@
     [
       "Marcus Giese",
       "Michael Ulrich"
+    ],
+    [
+      "Mario Lange",
+      "Tjorben Eckermann"
     ],
     [
       "Mario Siegel",

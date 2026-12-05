@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 32
+      "amount": 31
     }
   ],
-  "count": 222,
+  "count": 224,
   "teams": [
     [
       "Adrian Lange",
@@ -202,6 +202,10 @@
     [
       "Felix Hildebrandt",
       "Jannik Lieberum"
+    ],
+    [
+      "Felix Julius Weber",
+      "Marcel Wachtendonk"
     ],
     [
       "Felix Poser",

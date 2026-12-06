@@ -52,6 +52,16 @@ class CompetitionSpider(Spider):
             meta={"handle_httpstatus_list": [404]},
         )
 
+        yield scrapy.FormRequest(
+            method="GET",
+            url="https://my.raceresult.com/%s/results/list" % self.race_id,
+            formdata={
+                "key": self.race_key,
+                "listname": "Online|Final",
+                "contest": "1",
+            },
+        )
+
     def parse_slots(self, response):
         # registration tab is removed once registration has closed
         if response.status == 404:
@@ -76,6 +86,51 @@ class CompetitionSpider(Spider):
                     competition_id=self.competition_id,
                     names=sorted(map(self.fixName, names)),
                 )
+
+    def parse(self, response):
+        mapping = {
+            "#1_M": ("M", "M"),
+            "#2_M 100": ("M", "M 100"),
+            "#3_M 80": ("M", "M 80"),
+            "#4_Mix": ("X", None),
+            "#5_W": ("W", None),
+        }
+
+        results = []
+        groups = response.json()["data"]["#1_StairRun - Feuerwehr"]
+        for ident, records in groups.items():
+            (category, age_group) = mapping[ident.strip()]
+
+            for [_id, _startnr, _rank, bib, _team, name1, name2, duration] in records:
+                results.append(
+                    ResultItem(
+                        date=self.race_date,
+                        competition_id=self.competition_id,
+                        type="MPA",
+                        duration=self.fixDuration(duration),
+                        names=sorted(map(self.fixName, [name1, name2])),
+                        category=category,
+                        age_group=age_group,
+                        bib=bib,
+                        rank=ResultRankItem(),
+                    )
+                )
+
+        ranks = {"total": 1, "category": {}, "age_group": {}}
+        for result in sorted(results, key=lambda result: result["duration"]):
+            result["rank"]["total"] = ranks["total"]
+            ranks["total"] += 1
+
+            category = result["category"]
+            result["rank"]["category"] = ranks["category"].get(category, 1)
+            ranks["category"][category] = result["rank"]["category"] + 1
+
+            if result["age_group"]:
+                age_group = result["age_group"]
+                result["rank"]["age_group"] = ranks["age_group"].get(age_group, 1)
+                ranks["age_group"][age_group] = result["rank"]["age_group"] + 1
+
+        yield from results
 
 
 import pytest

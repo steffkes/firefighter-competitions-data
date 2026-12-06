@@ -2,14 +2,18 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 31
+      "amount": 30
     }
   ],
-  "count": 224,
+  "count": 230,
   "teams": [
     [
       "Adrian Lange",
       "Anton Herbst"
+    ],
+    [
+      "Alexander Haas",
+      "Tom Rebhan"
     ],
     [
       "Alexander Heise",
@@ -150,6 +154,10 @@
     [
       "Daniel Heil",
       "René Fäth"
+    ],
+    [
+      "Daniel Hinske",
+      "Ole Hying"
     ],
     [
       "Daniel Kraus",
@@ -358,6 +366,10 @@
     [
       "Marko Thieg",
       "Ronny Eichhorn"
+    ],
+    [
+      "Markus Dönnebrink",
+      "Patrick Steinke"
     ],
     [
       "Martin Ludwig",

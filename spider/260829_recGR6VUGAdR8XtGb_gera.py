@@ -47,7 +47,9 @@ class CompetitionSpider(Spider):
                 date=self.race_date,
                 competition_id=self.competition_id,
                 type="MPA",
-                duration=duration,
+                category=category,
+                age_group=age_group,
+                duration=self.fixDuration(duration),
                 names=[name],
                 rank=ResultRankItem(
                     total=rank_total + 1,

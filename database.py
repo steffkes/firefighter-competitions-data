@@ -68,6 +68,37 @@ for path, competition in filter(
     if data:
         extras.execute_values(cur, "INSERT INTO registration VALUES %s", data)
 
+cur.execute("DROP TABLE IF EXISTS participants_history")
+cur.execute(
+    """
+CREATE TABLE participants_history (
+  competition_id TEXT,
+  day DATE,
+  count INTEGER
+)
+"""
+)
+
+# the number of registered participants at the end of each day, from the
+# counts the collector appends to data/participants/counts.jsonl
+counts = {}
+with jsonlines.open(Path("data/participants/counts.jsonl")) as reader:
+    for record in reader:
+        if record.get("count") is None:
+            continue
+        # the last count of a day wins
+        key = (record["competition"], record["date"][:10])
+        if key not in counts or counts[key][0] <= record["date"]:
+            counts[key] = (record["date"], record["count"])
+extras.execute_values(
+    cur,
+    "INSERT INTO participants_history VALUES %s",
+    [
+        (competition_id, day, count)
+        for (competition_id, day), (_, count) in counts.items()
+    ],
+)
+
 cur.execute("DROP TABLE IF EXISTS results")
 cur.execute(
     """

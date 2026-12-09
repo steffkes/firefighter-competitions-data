@@ -78,7 +78,8 @@ CREATE TABLE results (
   names VARCHAR[],
   ranks JSON,
   category TEXT,
-  age_group TEXT
+  age_group TEXT,
+  bib TEXT
 )
 """
 )
@@ -107,6 +108,8 @@ for path in sorted(
                     json.dumps(computeRank(record)),
                     record.get("category"),
                     record.get("age_group"),
+                    # links a member's own time ("648-1") to the team ("648")
+                    record.get("bib"),
                 ),
                 reader,
             )

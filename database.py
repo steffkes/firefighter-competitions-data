@@ -76,7 +76,9 @@ CREATE TABLE results (
   duration TEXT,
   type TEXT,
   names VARCHAR[],
-  ranks JSON
+  ranks JSON,
+  category TEXT,
+  age_group TEXT
 )
 """
 )
@@ -103,6 +105,8 @@ for path in sorted(
                     record["type"],
                     record["names"],
                     json.dumps(computeRank(record)),
+                    record.get("category"),
+                    record.get("age_group"),
                 ),
                 reader,
             )

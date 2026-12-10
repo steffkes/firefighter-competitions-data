@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 27
+      "amount": 23
     }
   ],
-  "count": 242,
+  "count": 258,
   "teams": [
     [
       "Adrian Lange",
@@ -100,6 +100,14 @@
       "Yannick Eckelt"
     ],
     [
+      "Celine Müller",
+      "Jannik Becker"
+    ],
+    [
+      "Chiara Bubner",
+      "Maximilian Wagner"
+    ],
+    [
       "Christian Dießner",
       "Steffen Bruhnke"
     ],
@@ -192,6 +200,10 @@
       "Pascal Küstner"
     ],
     [
+      "Dominik Faust",
+      "Johannes Bosold"
+    ],
+    [
       "Dominik Fäth",
       "Marcel Fäth"
     ],
@@ -236,12 +248,20 @@
       "Lennard Egle"
     ],
     [
+      "Florian Erlenmaier",
+      "Florian Richter"
+    ],
+    [
       "Florian Oehme",
       "Franz Armin Engelhardt"
     ],
     [
       "Florian Schmidt",
       "Manuel Thiel"
+    ],
+    [
+      "Florian Sickert",
+      "Lena Sophie Behne"
     ],
     [
       "Florian Storm",
@@ -270,6 +290,10 @@
     [
       "Jan Scharff",
       "Timm Eberle"
+    ],
+    [
+      "Janine Gerber",
+      "Patrick Sauter"
     ],
     [
       "Jochen Haesemeyer",
@@ -396,6 +420,10 @@
       "Maurice Speck"
     ],
     [
+      "Marvin Hänel",
+      "Yasmin Wojcikiewicz"
+    ],
+    [
       "Matthias Kaden",
       "Michael Kaufmann"
     ],
@@ -462,6 +490,10 @@
     [
       "Patrick Niedzwetzki",
       "Swen Dausch"
+    ],
+    [
+      "Patrick Sauter",
+      "Tobias Fröhlich"
     ],
     [
       "Peter Wehr",

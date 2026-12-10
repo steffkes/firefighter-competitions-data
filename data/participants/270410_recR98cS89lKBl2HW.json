@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 23
+      "amount": 18
     }
   ],
-  "count": 258,
+  "count": 278,
   "teams": [
     [
       "Adrian Lange",
@@ -58,6 +58,10 @@
     [
       "André Möckl",
       "Kay Galler"
+    ],
+    [
+      "André Pappert",
+      "Steffen Deckert"
     ],
     [
       "Ann-Christin Siegel",
@@ -146,6 +150,10 @@
     [
       "Christoph Schehr",
       "Lucas Faul"
+    ],
+    [
+      "Clemens Gerstung",
+      "Jan Ral"
     ],
     [
       "Clemens Gutmann",
@@ -292,8 +300,20 @@
       "Timm Eberle"
     ],
     [
+      "Jan Wandrei",
+      "Toni Köth"
+    ],
+    [
       "Janine Gerber",
       "Patrick Sauter"
+    ],
+    [
+      "Jannis Demuth",
+      "Marc Stopfel"
+    ],
+    [
+      "Jessica Leisner",
+      "Luca Seifert"
     ],
     [
       "Jochen Haesemeyer",
@@ -338,6 +358,14 @@
     [
       "Katja Schack",
       "Nick Kämmer"
+    ],
+    [
+      "Kevin Kiessbauer",
+      "Niclas Wiener"
+    ],
+    [
+      "Kevin Voigt",
+      "Oliver Bauermeister"
     ],
     [
       "Kilian Kreutz",
@@ -420,6 +448,10 @@
       "Maurice Speck"
     ],
     [
+      "Marvin Bollmann",
+      "Tobias Reek"
+    ],
+    [
       "Marvin Hänel",
       "Yasmin Wojcikiewicz"
     ],
@@ -452,6 +484,10 @@
       "Patrick Kreß"
     ],
     [
+      "Michele Schammer",
+      "Tobias Fröhlich"
+    ],
+    [
       "Mirko Großmann",
       "Philipp Döhler"
     ],
@@ -466,6 +502,10 @@
     [
       "Nico Schwabe",
       "Valentin Bätz"
+    ],
+    [
+      "Nicolas Eitner",
+      "Philipp Dumbach"
     ],
     [
       "Niklas Neugebauer",

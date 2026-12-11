@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 18
+      "amount": 16
     }
   ],
-  "count": 278,
+  "count": 284,
   "teams": [
     [
       "Adrian Lange",
@@ -260,6 +260,14 @@
       "Florian Richter"
     ],
     [
+      "Florian Grätz",
+      "Luca Schwarz"
+    ],
+    [
+      "Florian Grätz",
+      "Robin Henke"
+    ],
+    [
       "Florian Oehme",
       "Franz Armin Engelhardt"
     ],
@@ -421,7 +429,7 @@
     ],
     [
       "Mario Lange",
-      "Tjorben Eckermann"
+      "Stefan Grosse"
     ],
     [
       "Mario Siegel",
@@ -562,6 +570,10 @@
     [
       "Steven Körber",
       "Wilhelm Martin"
+    ],
+    [
+      "Steven Weise",
+      "Vicky Schlichter"
     ]
   ]
 }

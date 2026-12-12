@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 15
+      "amount": 14
     }
   ],
-  "count": 290,
+  "count": 292,
   "teams": [
     [
       "Adrian Lange",
@@ -206,6 +206,10 @@
     [
       "Dennis Wernisch",
       "Pascal Küstner"
+    ],
+    [
+      "Dominic Scholz",
+      "Simon Gapp"
     ],
     [
       "Dominik Faust",

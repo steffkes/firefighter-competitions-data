@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 16
+      "amount": 15
     }
   ],
-  "count": 284,
+  "count": 290,
   "teams": [
     [
       "Adrian Lange",
@@ -256,6 +256,10 @@
       "Lennard Egle"
     ],
     [
+      "Florian Eichhorn",
+      "Mathias Nüchterlein"
+    ],
+    [
       "Florian Erlenmaier",
       "Florian Richter"
     ],
@@ -282,6 +286,10 @@
     [
       "Florian Storm",
       "Nils Krieger"
+    ],
+    [
+      "Frank Hergenröther",
+      "Tobias Hergenröther"
     ],
     [
       "Frank Saupe",
@@ -318,6 +326,10 @@
     [
       "Jannis Demuth",
       "Marc Stopfel"
+    ],
+    [
+      "Jasmin Bohun",
+      "Sabina Schembera"
     ],
     [
       "Jessica Leisner",

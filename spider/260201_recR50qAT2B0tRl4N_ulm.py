@@ -55,23 +55,21 @@ class Spider(scrapy.Spider):
             callback=self.parse_starters,
         )
 
-        """
-        for selector in range(1, 10):
+        for selector in range(1, 9):
             yield scrapy.FormRequest(
                 method="GET",
-                url="https://my.raceresult.com/%s/RRPublish/data/list" % self.race_id,
+                url="https://my.raceresult.com/%s/results/list" % self.race_id,
                 formdata={
                     "key": self.race_key,
                     "listname": "01 - Online|Results",
                     "contest": "1",
-                    "page": "results",
                     "selectorResult": str(selector),
                 },
                 cb_kwargs={
-                    "ranks": {9: {0: 1, 1: 2}, 8: {0: 3}}.get(selector, {}),
+                    # 8 = Finale, 7 = kleines Finale
+                    "ranks": {8: {0: 1, 1: 2}, 7: {0: 3}}.get(selector, {}),
                 },
             )
-        """
 
     def parse_starters(self, response):
         for [[_bib, _id, name1, name2]] in (response.json()["data"] or {}).values():
@@ -83,8 +81,8 @@ class Spider(scrapy.Spider):
     def parse(self, response, ranks):
         for index, [
             bib,
+            _id,
             rank,
-            _bib,
             names,
             _team,
             _q,
@@ -93,7 +91,7 @@ class Spider(scrapy.Spider):
             _cert,
             _cert_link,
         ] in enumerate(itertools.chain.from_iterable(response.json()["data"].values())):
-            if rank == "DNF":
+            if rank in ("DNF", "DSQ"):
                 continue
 
             result = ResultItem(

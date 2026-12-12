@@ -1,11 +1,34 @@
 from util import Spider, ParticipantItem, ResultItem, ResultRankItem, SlotItem
 import scrapy
+import re
 
 
 class CompetitionSpider(Spider):
     name = __name__
     race_id = "387452"
     race_key = "3973f4ac36e164a16715816bc65ccf5c"
+
+    @staticmethod
+    def fixName(name):
+        # "SPEIER Tim" -> "Tim Speier"
+        if not name:
+            return ""
+
+        return re.sub(
+            r"(([A-ZÄÜÖß]+[-\s])?([A-ZÄÜÖß]+))\s(.+)",
+            lambda match: " ".join(
+                [
+                    match.group(4),
+                    "".join(
+                        map(
+                            lambda str: str[0] + str[1:].lower(),
+                            filter(None, match.group(2, 3)),
+                        )
+                    ),
+                ]
+            ),
+            name,
+        )
 
     def start_requests(self):
         yield scrapy.FormRequest(
@@ -36,6 +59,28 @@ class CompetitionSpider(Spider):
             callback=self.parse_starters_relay,
         )
 
+        yield scrapy.FormRequest(
+            method="GET",
+            url="https://my.raceresult.com/%s/results/list" % self.race_id,
+            formdata={
+                "key": self.race_key,
+                "listname": "00_FIRE_TRAIL_NESSELWANG|Einzelwertung Ergebnisse Online",
+                "contest": "1",
+            },
+            callback=self.parse_results_single,
+        )
+
+        yield scrapy.FormRequest(
+            method="GET",
+            url="https://my.raceresult.com/%s/results/list" % self.race_id,
+            formdata={
+                "key": self.race_key,
+                "listname": "00_FIRE_TRAIL_NESSELWANG|Staffelwertung Ergebnisse Online",
+                "contest": "2",
+            },
+            callback=self.parse_results_relay,
+        )
+
     def parse_slots(self, response):
         yield SlotItem(
             competition_id=self.competition_id,
@@ -55,3 +100,100 @@ class CompetitionSpider(Spider):
                 competition_id=self.competition_id,
                 names=sorted([name_1, name_2]),
             )
+
+    @staticmethod
+    def withTotalRank(results):
+        for total, result in enumerate(
+            sorted(results, key=lambda result: result["duration"]), start=1
+        ):
+            result["rank"]["total"] = total
+            yield result
+
+    def parse_results_single(self, response):
+        # {"#1_Männer": [...], "#2_Frauen": [...]}
+        categories = {"Männer": "M", "Frauen": "W"}
+        results = []
+        for group, items in response.json()["data"].items():
+            for [
+                bib,
+                _id,
+                rank,
+                name,
+                _club,
+                _year,
+                _t1,
+                _t2,
+                raw_duration,
+                _gap,
+            ] in items:
+                if not re.match(r"^\d+\.$", rank):
+                    continue
+
+                results.append(
+                    ResultItem(
+                        date=self.race_date,
+                        competition_id=self.competition_id,
+                        type="OPA",
+                        duration=self.fixDuration(raw_duration),
+                        names=[self.fixName(name)],
+                        category=categories[group.split("_", 1)[1]],
+                        bib=bib,
+                        rank=ResultRankItem(category=int(rank[:-1])),
+                    )
+                )
+
+        yield from self.withTotalRank(results)
+
+    def parse_results_relay(self, response):
+        # {"#1_Männer Staffel": [...], "#2_Mixed Staffel": [...]}
+        categories = {"Männer Staffel": "M relay", "Mixed Staffel": "X relay"}
+        results = []
+        for group, items in response.json()["data"].items():
+            for [
+                bib,
+                _id,
+                rank,
+                station,
+                _club,
+                raw_duration,
+                _gap,
+                name_1,
+                _t1,
+                name_2,
+                _t2,
+            ] in items:
+                if station != "ZIEL" or not re.match(r"^\d+\.$", rank):
+                    continue
+
+                results.append(
+                    ResultItem(
+                        date=self.race_date,
+                        competition_id=self.competition_id,
+                        type="OPA",
+                        duration=self.fixDuration(raw_duration),
+                        names=sorted(
+                            re.sub(r"\s*\(\d+\)\s*$", "", name.strip())
+                            for name in [name_1, name_2]
+                        ),
+                        category=categories[group.split("_", 1)[1]],
+                        bib=bib,
+                        rank=ResultRankItem(category=int(rank[:-1])),
+                    )
+                )
+
+        yield from self.withTotalRank(results)
+
+
+import pytest
+
+
+@pytest.mark.parametrize(
+    "input,output",
+    [
+        ("SPEIER Tim", "Tim Speier"),
+        ("REICHART Matthias", "Matthias Reichart"),
+        (None, ""),
+    ],
+)
+def test_fixName(input, output):
+    assert CompetitionSpider.fixName(input) == output

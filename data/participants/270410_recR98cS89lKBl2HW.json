@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 14
+      "amount": 13
     }
   ],
-  "count": 292,
+  "count": 296,
   "teams": [
     [
       "Adrian Lange",
@@ -222,6 +222,10 @@
     [
       "Dominik Strba",
       "Mario Blaschke"
+    ],
+    [
+      "Eileen Holzmann",
+      "Martin Holzmann"
     ],
     [
       "Enrico Kohl",
@@ -482,6 +486,10 @@
     [
       "Matthias Kaden",
       "Michael Kaufmann"
+    ],
+    [
+      "Matthias Krähahn",
+      "Ulrike Westerhoff"
     ],
     [
       "Matthias Weickmann",

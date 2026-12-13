@@ -1,5 +1,7 @@
-from util import RottweilSpider, ParticipantItem
+from util import RottweilSpider, ParticipantItem, ResultItem, ResultRankItem
 import itertools
+import re
+import scrapy
 
 
 class CompetitionSpider(RottweilSpider):
@@ -10,6 +12,66 @@ class CompetitionSpider(RottweilSpider):
 
     custom_starter = [(5, "#1_5"), (6, "#1_6")]
     listname = "07-TEILNEHMER-PUBLIC|Teilnehmer ABC"
+
+    # the "01 - Detail|Details Team" list RottweilSpider reads is gone in 2026;
+    # the team results are only published as "Ergebnisliste MW - Team"
+    results_listname = "02-ERGEBNISSE|Ergebnisliste MW - Team"
+
+    def start_requests(self):
+        for request in super().start_requests():
+            if request.callback is not None:  # participants
+                yield request
+
+        for contest, competition_type in [(5, "MPA"), (6, "OPA")]:
+            yield scrapy.FormRequest(
+                method="GET",
+                url="https://my.raceresult.com/%s/results/list" % self.race_id,
+                formdata={
+                    "key": self.race_key,
+                    "listname": self.results_listname,
+                    "contest": str(contest),
+                },
+                cb_kwargs={"competition_type": competition_type},
+            )
+
+    def parse(self, response, competition_type):
+        results = []
+        for groups in response.json()["data"].values():
+            for group, entries in groups.items():
+                category = {"Männer": "M", "Frauen": "W", "Mixed": "X"}[
+                    group.split("_", 1)[1]
+                ]
+                for [_id, _bib2, raw_rank, bib, names, age_group, _team, raw_duration] in entries:
+                    rank = re.match(r"^(\d+)\.", raw_rank)
+                    if not rank:  # DNF, DSQ, a.k. (außer Konkurrenz)
+                        continue
+                    results.append(
+                        ResultItem(
+                            date=self.race_date,
+                            competition_id=self.competition_id,
+                            type=competition_type,
+                            duration=self.fixDuration(raw_duration),
+                            names=sorted(
+                                name.split("(")[0].strip() for name in names.split(" / ")
+                            ),
+                            category=category,
+                            age_group=age_group,
+                            rank=ResultRankItem(category=int(rank.group(1))),
+                            bib=bib,
+                        )
+                    )
+
+        # the list only has the rank per category, derive total and age group
+        results.sort(key=lambda result: result["duration"])
+        age_groups = {}
+        for total, result in enumerate(results, start=1):
+            age_group = age_groups[result["age_group"]] = (
+                age_groups.get(result["age_group"], 0) + 1
+            )
+            result["rank"] = ResultRankItem(
+                total=total, category=result["rank"]["category"], age_group=age_group
+            )
+            yield result
 
     @staticmethod
     def fixName(name):

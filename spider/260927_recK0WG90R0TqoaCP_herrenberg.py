@@ -71,7 +71,7 @@ class CompetitionSpider(Spider):
                 "contest": "1",
                 "f": "Wertung: Fireheroes LeonbergMännlich",
             },
-            cb_kwargs={"category": "M", "key": "#1_Männlich"},
+            cb_kwargs={"category": "M", "key": "#2_Männlich"},
         )
 
         yield scrapy.FormRequest(
@@ -83,7 +83,7 @@ class CompetitionSpider(Spider):
                 "contest": "1",
                 "f": "Wertung: Fireheroes LeonbergWeiblich",
             },
-            cb_kwargs={"category": "W", "key": "#2_Weiblich"},
+            cb_kwargs={"category": "W", "key": "#3_Weiblich"},
         )
 
     def parse_starters(self, response):
@@ -104,7 +104,7 @@ class CompetitionSpider(Spider):
 
     def parse(self, response, category, key=None):
         data = (
-            (response.json()["data"] or {}).get("#1_Wertung: Fireheroes Leonberg")
+            (response.json()["data"] or {}).get("#2_Wertung: Kuhn Decker Wertung")
         ) or {}
 
         if key:

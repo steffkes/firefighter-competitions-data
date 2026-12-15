@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 13
+      "amount": 10
     }
   ],
-  "count": 296,
+  "count": 308,
   "teams": [
     [
       "Adrian Lange",
@@ -66,6 +66,10 @@
     [
       "Ann-Christin Siegel",
       "Ine Heitzenröder"
+    ],
+    [
+      "Anna Hoffmann",
+      "Jasmin Hoffmann"
     ],
     [
       "Annika Weitzmann",
@@ -212,6 +216,10 @@
       "Simon Gapp"
     ],
     [
+      "Dominice Hoffmann",
+      "Franzi Dorn"
+    ],
+    [
       "Dominik Faust",
       "Johannes Bosold"
     ],
@@ -238,6 +246,10 @@
     [
       "Eva Quaas",
       "Isabell Vollrath"
+    ],
+    [
+      "Fabian Bürge",
+      "Steve Leinhos"
     ],
     [
       "Fabian Schröter",
@@ -320,6 +332,10 @@
       "Petr Urban"
     ],
     [
+      "Jamie Petzold",
+      "Robin Bleeck"
+    ],
+    [
       "Jan Scharff",
       "Timm Eberle"
     ],
@@ -398,6 +414,10 @@
     [
       "Kilian Kreutz",
       "Torsten Schack"
+    ],
+    [
+      "Lars Dorn",
+      "Thomas Hoffmann"
     ],
     [
       "Lars Wachsmuth",
@@ -526,6 +546,10 @@
     [
       "Mitsch Christian",
       "Weickmann Matthias"
+    ],
+    [
+      "Moritz Braun",
+      "Stefan Heyder Görgen"
     ],
     [
       "Moritz Wegerich",

@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 10
+      "amount": 6
     }
   ],
-  "count": 308,
+  "count": 326,
   "teams": [
     [
       "Adrian Lange",
@@ -30,6 +30,10 @@
     [
       "Alexander Lang",
       "Michael Strauch"
+    ],
+    [
+      "Aline Krouhs",
+      "Lilly Kaiser"
     ],
     [
       "Andreas Bezikofer",
@@ -76,8 +80,16 @@
       "Domenik Weitzmann"
     ],
     [
+      "Anselm Waigand",
+      "Bruno Zieger"
+    ],
+    [
       "Anthony Honke",
       "Domenik Gerngross"
+    ],
+    [
+      "Antje Vetter",
+      "Susanne Gaßmann"
     ],
     [
       "Ben Schwan",
@@ -90,6 +102,10 @@
     [
       "Björn Herborn",
       "Daniel Pätzolt"
+    ],
+    [
+      "Bohun Jasmin",
+      "Laura Wiench"
     ],
     [
       "Brian Nietmann",
@@ -348,6 +364,10 @@
       "Patrick Sauter"
     ],
     [
+      "Jannek Wierschin",
+      "Lilly Ellen Behne"
+    ],
+    [
       "Jannis Demuth",
       "Marc Stopfel"
     ],
@@ -362,6 +382,10 @@
     [
       "Jochen Haesemeyer",
       "Pascal Seifried"
+    ],
+    [
+      "Johannes Ludwig",
+      "Maik Rosenbauer"
     ],
     [
       "Johannes Röß",
@@ -398,6 +422,14 @@
     [
       "Karel Zapletal",
       "Tomáš Zapletal"
+    ],
+    [
+      "Karolin Barcsik",
+      "Tanja Raupach"
+    ],
+    [
+      "Kathryn Gräfe",
+      "Paul Seifert"
     ],
     [
       "Katja Schack",
@@ -554,6 +586,10 @@
     [
       "Moritz Wegerich",
       "René Stange"
+    ],
+    [
+      "Nadine Weidhaus",
+      "Sören Stier"
     ],
     [
       "Nico Schwabe",

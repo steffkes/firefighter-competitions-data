@@ -1,7 +1,7 @@
 {
   "competition_id": "recyoQaCAQenf7Fd4",
   "slots": [],
-  "count": 120,
+  "count": 164,
   "teams": [
     [
       "Adrian Kirchner",
@@ -22,6 +22,10 @@
     [
       "Andreas Fischer",
       "Christian Kreit"
+    ],
+    [
+      "Andreas Lamotte",
+      "Tom Grabowski"
     ],
     [
       "Andreas Zuber",
@@ -45,6 +49,10 @@
     ],
     [
       "Anna-Lena Wieland",
+      "Laura Herr"
+    ],
+    [
+      "Anna-Lena Wieland",
       "Robin Gölz"
     ],
     [
@@ -54,6 +62,18 @@
     [
       "Ben Zimmermann",
       "Konstantin Schmitt"
+    ],
+    [
+      "Benedikt Schacht",
+      "Leon Röder"
+    ],
+    [
+      "Benjamin Hess",
+      "David Bergmann"
+    ],
+    [
+      "Bjarne Hartmann",
+      "Dave Czarnecki"
     ],
     [
       "Björn Hug",
@@ -66,6 +86,10 @@
     [
       "Christian Dröbs",
       "Torsten Rohmann"
+    ],
+    [
+      "Christian Lippold",
+      "Niklas Schumacher"
     ],
     [
       "Christian Marquardt",
@@ -96,6 +120,14 @@
       "Simon Klaudt"
     ],
     [
+      "David Stilper",
+      "Nicole Tuchbreiter"
+    ],
+    [
+      "Denis Petsch",
+      "Nele Otter"
+    ],
+    [
       "Dennis Özdamar",
       "Lukas Urbasik"
     ],
@@ -108,16 +140,44 @@
       "Till Heller"
     ],
     [
+      "Enrico Werner",
+      "Meiko Bockheim"
+    ],
+    [
+      "Felix Brand",
+      "Vera Schäfer"
+    ],
+    [
       "Felix Funke",
       "Moritz Diehl"
+    ],
+    [
+      "Felix Wendt",
+      "Matthias Müller"
+    ],
+    [
+      "Finn Janzen",
+      "Marcel Miebach"
     ],
     [
       "Florian Richter",
       "Jana Zepter"
     ],
     [
+      "Friederike Dieckhoff",
+      "Martin Seubert"
+    ],
+    [
+      "Fynn Wildermuth",
+      "Sina Münch"
+    ],
+    [
       "Gregor Ruso",
       "Nicolas Vucko"
+    ],
+    [
+      "Hans Peter Lorenz",
+      "Lucas Fischer"
     ],
     [
       "Ingo Kolhoff",
@@ -152,8 +212,16 @@
       "Thomas Sturm"
     ],
     [
+      "Johannes Wirtz",
+      "Kai Rolshofen"
+    ],
+    [
       "Jolina Spangenberg",
       "Leo Kinne"
+    ],
+    [
+      "Judith Göbel",
+      "Nina Diez Rossi"
     ],
     [
       "Julia Dawid",
@@ -180,6 +248,10 @@
       "Maximilian Pickartz"
     ],
     [
+      "Lars Schunke",
+      "Maximilian Reckow"
+    ],
+    [
       "Luca Otten",
       "Patrick Hermes"
     ],
@@ -188,12 +260,24 @@
       "Yola Schwarz"
     ],
     [
+      "Lukas Grebe",
+      "Marvin Hemmersbach"
+    ],
+    [
+      "Manuel Zarges",
+      "Michel Verdoodt"
+    ],
+    [
       "Marc Brumund",
       "Michael Kuper"
     ],
     [
       "Marco Däinghaus",
       "Niklas Lomberg"
+    ],
+    [
+      "Matthias Weickmann",
+      "Nicole Tuchbreiter"
     ],
     [
       "Max Raudßus",
@@ -230,6 +314,10 @@
     [
       "Petra Koch",
       "Thomas Heinold"
+    ],
+    [
+      "Philipp Ehniß",
+      "Tim Rothfuß"
     ],
     [
       "Sabina Schembera",

@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 6
+      "amount": 5
     }
   ],
-  "count": 326,
+  "count": 328,
   "teams": [
     [
       "Adrian Lange",
@@ -42,6 +42,10 @@
     [
       "Andreas Engelhardt",
       "Christian Rau"
+    ],
+    [
+      "Andreas Lohfing",
+      "Philipp Rommel"
     ],
     [
       "Andreas Mänz",

@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 2
+      "amount": 0
     }
   ],
-  "count": 342,
+  "count": 348,
   "teams": [
     [
       "Adrian Lange",
@@ -102,6 +102,10 @@
     [
       "Ben Schwan",
       "Kay Hagenbach"
+    ],
+    [
+      "Benjamin Höck",
+      "Tim Beucher"
     ],
     [
       "Benjamin Vaupel",
@@ -320,6 +324,10 @@
       "Robin Henke"
     ],
     [
+      "Florian Mittler",
+      "Thorsten Kelichhaus"
+    ],
+    [
       "Florian Oehme",
       "Franz Armin Engelhardt"
     ],
@@ -398,6 +406,10 @@
     [
       "Jochen Haesemeyer",
       "Pascal Seifried"
+    ],
+    [
+      "Johann Hegel",
+      "Steve Roidl"
     ],
     [
       "Johannes Ludwig",

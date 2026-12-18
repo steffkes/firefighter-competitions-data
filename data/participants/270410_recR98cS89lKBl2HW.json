@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 3
+      "amount": 2
     }
   ],
-  "count": 336,
+  "count": 342,
   "teams": [
     [
       "Adrian Lange",
@@ -276,6 +276,10 @@
       "Steve Leinhos"
     ],
     [
+      "Fabian Ganzner",
+      "Weiß Sebastian"
+    ],
+    [
       "Fabian Schröter",
       "Wayne Lüdecke"
     ],
@@ -472,6 +476,10 @@
       "Thomas Hoffmann"
     ],
     [
+      "Lars Kreidel",
+      "Michael Biester"
+    ],
+    [
       "Lars Wachsmuth",
       "Paul Apel"
     ],
@@ -538,6 +546,10 @@
     [
       "Markus Dönnebrink",
       "Patrick Steinke"
+    ],
+    [
+      "Martin Alt",
+      "Tobias Keinforff"
     ],
     [
       "Martin Ludwig",

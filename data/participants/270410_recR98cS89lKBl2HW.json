@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 5
+      "amount": 3
     }
   ],
-  "count": 330,
+  "count": 336,
   "teams": [
     [
       "Adrian Lange",
@@ -62,6 +62,10 @@
     [
       "Andreas Unger",
       "Marcel Groth"
+    ],
+    [
+      "Andreas Wittmann",
+      "Christian Krause"
     ],
     [
       "André Möckl",
@@ -329,6 +333,10 @@
     ],
     [
       "Frank Hergenröther",
+      "Oliver Adelhardt"
+    ],
+    [
+      "Frank Hergenröther",
       "Tobias Hergenröther"
     ],
     [
@@ -410,6 +418,10 @@
     [
       "Julian Lohrey",
       "Marcel Löwer"
+    ],
+    [
+      "Julian Schmidt",
+      "Patrick Neubauer"
     ],
     [
       "Jörg Bohun",

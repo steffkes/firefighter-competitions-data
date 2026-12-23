@@ -44,7 +44,7 @@ class CompetitionSpider(Spider):
 
         fixName = lambda name: re.match(r"^(.+)\s+\w\s+\d+$", name).group(1).strip()
 
-        for contest, type, participant_contest in [(1, "OPA", 9026), (2, "MPA", 9027)]:
+        for contest, type, participant_contest in [(1, "MPA", 9026), (2, "OPA", 9027)]:
             r = requests.post(
                 "https://www.anmeldungs-service.de/module/teilnehmer/staffel_cache.php",
                 params={

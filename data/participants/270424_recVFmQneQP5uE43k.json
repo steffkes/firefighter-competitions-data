@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 174
+      "amount": 169
     }
   ],
-  "count": 152,
+  "count": 162,
   "teams": [
     [
       "Alexander Neininger",
@@ -22,6 +22,10 @@
     [
       "Andreas Schäch",
       "Markus Unkel"
+    ],
+    [
+      "Andreas Wirth",
+      "Matthias Maurer"
     ],
     [
       "André Wendel",
@@ -112,12 +116,20 @@
       "Jochen Mink"
     ],
     [
+      "Fabian Missfelder",
+      "Juliane Ruf"
+    ],
+    [
       "Felix Jäckle",
       "Maik Metzger"
     ],
     [
       "Finn Runge",
       "Jan Dieterle"
+    ],
+    [
+      "Florian Richter",
+      "Sebastian Stamer"
     ],
     [
       "Florian Wirth",
@@ -130,6 +142,10 @@
     [
       "Hannes Schmid",
       "Jochen Stolz"
+    ],
+    [
+      "Hannes Schreiber",
+      "Thomas Herbst"
     ],
     [
       "Hedda Remp",
@@ -218,6 +234,10 @@
     [
       "Leonit Bajrami",
       "Michael Schittenhelm"
+    ],
+    [
+      "Linus Moosmann",
+      "Manuel Schill"
     ],
     [
       "Lorant Lübben",

@@ -147,6 +147,8 @@ def warn(spider, message):
     # shows up as an annotation on the GitHub Actions run
     print("::warning title=%s::%s" % (spider.name, message), flush=True)
     spider.logger.warning(message)
+    # makes run_spider.py fail
+    spider.crawler.stats.inc_value("data/warnings")
 
 
 def export(exporter_class, items):

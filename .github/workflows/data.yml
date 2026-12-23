@@ -4,10 +4,34 @@ on:
     - cron: "*/10 * * * *"
 
 jobs:
-  fetch:
+  list:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
+    outputs:
+      spiders: ${{ steps.list.outputs.spiders }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        run: |
+          set -o pipefail
+          spiders=$(python3 active_spiders.py | jq -Rnc '[inputs | select(. != "") | ltrimstr("spider/") | rtrimstr(".py")]')
+          echo "$spiders" | jq
+          echo "spiders=$spiders" >> "$GITHUB_OUTPUT"
+
+  # one job per spider, a failing one doesn't stop the others
+  fetch:
+    name: ${{ matrix.spider }}
+    needs: list
+    if: needs.list.outputs.spiders != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        spider: ${{ fromJSON(needs.list.outputs.spiders) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -15,10 +39,42 @@ jobs:
           python-version: "3.12"
           cache: "pip"
       - run: pip install -r requirements.txt
-      - run: >
-          python active_spiders.py |
-          tee /dev/stderr |
-          xargs -L1 scrapy runspider
+      - run: python run_spider.py "spider/${{ matrix.spider }}.py"
+      # also after a failure: slots may be updated, the last good list is kept
+      - id: changes
+        if: ${{ !cancelled() }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/changes"
+          git ls-files -z --modified --others --exclude-standard data |
+            xargs -0 -r cp --parents -t "$RUNNER_TEMP/changes"
+          find "$RUNNER_TEMP/changes" -type f
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: ${{ matrix.spider }}
+          path: ${{ runner.temp }}/changes
+          if-no-files-found: ignore
+          retention-days: 1
+
+  # the only job that writes to the repository
+  commit:
+    needs: [list, fetch]
+    if: ${{ !cancelled() && needs.list.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          merge-multiple: true
       - run: scrapy runspider collector.py
         env:
           AIRTABLE_API_KEY: ${{ secrets.AIRTABLE_API_KEY }}

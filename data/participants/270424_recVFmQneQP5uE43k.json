@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 164
+      "amount": 159
     }
   ],
-  "count": 172,
+  "count": 182,
   "teams": [
     [
       "Alexander Neininger",
@@ -42,6 +42,10 @@
     [
       "Axel Bohnert",
       "Manuela Hermann"
+    ],
+    [
+      "Ben Zimmermann",
+      "Konstantin Schmitt"
     ],
     [
       "Benedikt Demond",
@@ -124,6 +128,10 @@
       "Simon Vogg"
     ],
     [
+      "Emil Zechel",
+      "Fabian Löffelhardt"
+    ],
+    [
       "Fabian Bürg",
       "Jochen Mink"
     ],
@@ -166,6 +174,10 @@
     [
       "Hedda Remp",
       "Stefan Roßberg"
+    ],
+    [
+      "Heiko Gorny",
+      "Nico Götz"
     ],
     [
       "Helena Künzel",
@@ -276,6 +288,10 @@
       "Matthias Scherzinger"
     ],
     [
+      "Marcel Walter",
+      "Tim Frey"
+    ],
+    [
       "Mariella Fischer",
       "Sarah Ohnmacht"
     ],
@@ -338,6 +354,10 @@
     [
       "Paul Unger",
       "Tim Ferletic"
+    ],
+    [
+      "Peter Weber",
+      "Tobias Wolf-Kemp"
     ],
     [
       "Reinhard Großer",

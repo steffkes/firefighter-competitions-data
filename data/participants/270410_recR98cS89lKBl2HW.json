@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 0
+      "amount": 11
     }
   ],
-  "count": 350,
+  "count": 352,
   "teams": [
     [
       "Adrian Lange",
@@ -394,6 +394,10 @@
     [
       "Jannis Demuth",
       "Marc Stopfel"
+    ],
+    [
+      "Jannis Räßler",
+      "Joachim Kamprad"
     ],
     [
       "Jasmin Bohun",

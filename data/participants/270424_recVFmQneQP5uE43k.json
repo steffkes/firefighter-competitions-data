@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 115
+      "amount": 104
     }
   ],
-  "count": 270,
+  "count": 292,
   "teams": [
     [
       "Alexander Neininger",
@@ -56,12 +56,20 @@
       "Mike Schätzle"
     ],
     [
+      "Armin Buser",
+      "Martin Walzer"
+    ],
+    [
       "Armin Moser",
       "Herbert Joos"
     ],
     [
       "Axel Bohnert",
       "Manuela Hermann"
+    ],
+    [
+      "Ayla Schulz",
+      "Christian Schwendemann"
     ],
     [
       "Balazs Pollak",
@@ -132,6 +140,10 @@
       "Max Mayer"
     ],
     [
+      "Christian Krieg",
+      "Lukas Henninger"
+    ],
+    [
       "Christian Maurer",
       "Christian Winter"
     ],
@@ -150,6 +162,14 @@
     [
       "Christina Ettwein",
       "Denis Torre"
+    ],
+    [
+      "Christine Kaiser",
+      "Steffen Waschki"
+    ],
+    [
+      "Christofer Adamczyk",
+      "Johannes Ummenhofer"
     ],
     [
       "Christoph Brucks",
@@ -190,6 +210,10 @@
     [
       "Dominik Brüstle",
       "Marc Sandforth"
+    ],
+    [
+      "Ela Bierler",
+      "Theresa Eules"
     ],
     [
       "Emil Zechel",
@@ -242,6 +266,10 @@
     [
       "Finn Runge",
       "Jan Dieterle"
+    ],
+    [
+      "Florian Krannich",
+      "Luis Herter"
     ],
     [
       "Florian Richter",
@@ -332,6 +360,10 @@
       "Petra Koch"
     ],
     [
+      "Julia Wester",
+      "Martin Franke"
+    ],
+    [
       "Julian Heinz",
       "Marius Heinz"
     ],
@@ -416,6 +448,10 @@
       "Martin Weber"
     ],
     [
+      "Lucas Beyer",
+      "Yola Schwarz"
+    ],
+    [
       "Lukas Link",
       "Markus Braun"
     ],
@@ -430,6 +466,10 @@
     [
       "Manuel Hildebrandt",
       "Matthias Scherzinger"
+    ],
+    [
+      "Marc Richter",
+      "Michael Arnegger"
     ],
     [
       "Marcel Sulz",
@@ -462,6 +502,10 @@
     [
       "Mathias Hepting",
       "Theresa Schäfer"
+    ],
+    [
+      "Matthias Hering",
+      "Stefan Brand"
     ],
     [
       "Matthias Moore",

@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 166
+      "amount": 164
     }
   ],
-  "count": 168,
+  "count": 172,
   "teams": [
     [
       "Alexander Neininger",
@@ -104,6 +104,10 @@
       "Ralf Oberle"
     ],
     [
+      "Christoph Brucks",
+      "Felix Pilger"
+    ],
+    [
       "Damian Pyka",
       "Jasmin Bohun"
     ],
@@ -146,6 +150,10 @@
     [
       "Gerd Przechowski",
       "Niklas Tenhaak"
+    ],
+    [
+      "Gerrit Heiden",
+      "Jonas Mecke"
     ],
     [
       "Hannes Schmid",

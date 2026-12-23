@@ -25,7 +25,7 @@ class Spider(scrapy.Spider):
         yield from map(
             lambda path: scrapy.Request("file://%s" % path.resolve()),
             filter(
-                lambda path: path.stat().st_size,
+                lambda path: path.exists() and path.stat().st_size,
                 map(
                     lambda path: Path("data/participants").joinpath(
                         re.match(r"^\d+_[^_]+", path.name)[0] + ".json"

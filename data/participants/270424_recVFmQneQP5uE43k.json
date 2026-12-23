@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 156
+      "amount": 115
     }
   ],
-  "count": 188,
+  "count": 270,
   "teams": [
     [
       "Alexander Neininger",
@@ -16,12 +16,24 @@
       "Dominic Evers"
     ],
     [
+      "Andreas Bezikofer",
+      "Markus Moser"
+    ],
+    [
       "Andreas Fischer",
       "Christian Kreit"
     ],
     [
+      "Andreas Joos",
+      "Andreas Mohr"
+    ],
+    [
       "Andreas Schäch",
       "Markus Unkel"
+    ],
+    [
+      "Andreas Wilhelm",
+      "Christian Bradler"
     ],
     [
       "Andreas Wirth",
@@ -32,6 +44,10 @@
       "Christopher Wiest"
     ],
     [
+      "Angela Heitzer",
+      "Jörg Elsenbruch"
+    ],
+    [
       "Anna Oehle",
       "Nikita Bauser"
     ],
@@ -40,8 +56,16 @@
       "Mike Schätzle"
     ],
     [
+      "Armin Moser",
+      "Herbert Joos"
+    ],
+    [
       "Axel Bohnert",
       "Manuela Hermann"
+    ],
+    [
+      "Balazs Pollak",
+      "Roman Dietz"
     ],
     [
       "Ben Zimmermann",
@@ -58,6 +82,10 @@
     [
       "Benedikt Schlegel",
       "Tobias Missfelder"
+    ],
+    [
+      "Benedikt Zimmermann",
+      "Eric Niebergall"
     ],
     [
       "Bernd Achstetter",
@@ -100,6 +128,10 @@
       "Petra Koch"
     ],
     [
+      "Christian Korupp",
+      "Max Mayer"
+    ],
+    [
       "Christian Maurer",
       "Christian Winter"
     ],
@@ -116,8 +148,16 @@
       "Ralf Oberle"
     ],
     [
+      "Christina Ettwein",
+      "Denis Torre"
+    ],
+    [
       "Christoph Brucks",
       "Felix Pilger"
+    ],
+    [
+      "Christopher Hauser",
+      "Katja Fuchs"
     ],
     [
       "Damian Pyka",
@@ -128,12 +168,28 @@
       "Stefan Matheis"
     ],
     [
+      "Daniel Grujic",
+      "Martin Klein"
+    ],
+    [
       "Daniel Rapp",
       "Johannes Kammerer"
     ],
     [
       "Daniel Vogg",
       "Simon Vogg"
+    ],
+    [
+      "David Niethammer",
+      "Klaus Rinderknecht"
+    ],
+    [
+      "Dennis Baumann",
+      "Johannes Ernst"
+    ],
+    [
+      "Dominik Brüstle",
+      "Marc Sandforth"
     ],
     [
       "Emil Zechel",
@@ -148,12 +204,40 @@
       "Juliane Ruf"
     ],
     [
+      "Fabian Schuhwerk",
+      "Sebastian Ehinger"
+    ],
+    [
+      "Fabian Sätzler",
+      "Max Seng"
+    ],
+    [
       "Falco Gröschel",
       "Linus Sühring"
     ],
     [
       "Felix Jäckle",
       "Maik Metzger"
+    ],
+    [
+      "Felix Meyer",
+      "Mario Schäfer"
+    ],
+    [
+      "Felix Müller",
+      "Janik Herchenbach"
+    ],
+    [
+      "Ferdinand Karle",
+      "Marco Klausmann"
+    ],
+    [
+      "Ferdinand Oser",
+      "Sven Reuter"
+    ],
+    [
+      "Ferdinand Oser",
+      "Tim Schaffert"
     ],
     [
       "Finn Runge",
@@ -174,6 +258,14 @@
     [
       "Gerrit Heiden",
       "Jonas Mecke"
+    ],
+    [
+      "Hagen Scherer",
+      "Matthias Schmitt"
+    ],
+    [
+      "Hagos Atobrhan",
+      "Johannes Bausch"
     ],
     [
       "Hannes Schmid",
@@ -206,6 +298,14 @@
     [
       "Jannik Merling",
       "Lena Hoch"
+    ],
+    [
+      "Jannik Merling",
+      "Michael Biehler"
+    ],
+    [
+      "Jens Rybarczyk",
+      "Robert Macieczyk"
     ],
     [
       "Joachim Wollstädt",
@@ -248,6 +348,10 @@
       "Vanessa Kopp"
     ],
     [
+      "Justin Mang",
+      "Stefan Swoboda"
+    ],
+    [
       "Jörg Weimer",
       "Kalle Müller"
     ],
@@ -256,12 +360,32 @@
       "Louis Sobisch"
     ],
     [
+      "Jürgen Wolf",
+      "Lukas Kruthoff"
+    ],
+    [
+      "Kai Jäckh",
+      "Linus Kerzel"
+    ],
+    [
       "Kerstin Schaack",
       "Patrick Schaack"
     ],
     [
+      "Kevin Stauß",
+      "Selina Leber"
+    ],
+    [
+      "Klaus Hofmann",
+      "Leo Hofmann"
+    ],
+    [
       "Lea Weis",
       "Lucas Katzenmeyer"
+    ],
+    [
+      "Leon Homburger",
+      "Lukas Graf"
     ],
     [
       "Leonard Rother",
@@ -284,8 +408,16 @@
       "Luke Wübbe"
     ],
     [
+      "Louis Possler",
+      "Luca Rißler"
+    ],
+    [
       "Luca Zimmermann",
       "Martin Weber"
+    ],
+    [
+      "Lukas Link",
+      "Markus Braun"
     ],
     [
       "Lukas Sauter",
@@ -300,8 +432,16 @@
       "Matthias Scherzinger"
     ],
     [
+      "Marcel Sulz",
+      "Marius Rothfelder"
+    ],
+    [
       "Marcel Walter",
       "Tim Frey"
+    ],
+    [
+      "Marcus Popp",
+      "Michael Endres"
     ],
     [
       "Mariella Fischer",
@@ -312,12 +452,24 @@
       "Moritz Lutz"
     ],
     [
+      "Markus Mezger",
+      "Simon Mezger"
+    ],
+    [
       "Martin Köberle",
       "Nick Hespeler"
     ],
     [
+      "Mathias Hepting",
+      "Theresa Schäfer"
+    ],
+    [
       "Matthias Moore",
       "Oliver Schwanda"
+    ],
+    [
+      "Max Dürr",
+      "Tobias Steffan"
     ],
     [
       "Maximilian Müller",
@@ -360,6 +512,10 @@
       "Patrick Vogt"
     ],
     [
+      "Pascal Straub",
+      "Sarah Masser"
+    ],
+    [
       "Paul Stöhr",
       "Stefan Hezel"
     ],
@@ -374,6 +530,14 @@
     [
       "Reinhard Großer",
       "Selina Strempel"
+    ],
+    [
+      "Robert Stadler",
+      "Sven Maute"
+    ],
+    [
+      "Sascha Müller",
+      "Tobias Dorer"
     ],
     [
       "Sascha Unsöld",

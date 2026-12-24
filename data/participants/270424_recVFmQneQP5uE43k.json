@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 104
+      "amount": 101
     }
   ],
-  "count": 292,
+  "count": 298,
   "teams": [
     [
       "Alexander Neininger",
@@ -324,6 +324,10 @@
       "Joshua Hänel"
     ],
     [
+      "Jannik Kaltenbach",
+      "Tobias Kaltenbach"
+    ],
+    [
       "Jannik Merling",
       "Lena Hoch"
     ],
@@ -496,6 +500,10 @@
       "Simon Mezger"
     ],
     [
+      "Martim Blepp",
+      "Nico Bentele"
+    ],
+    [
       "Martin Köberle",
       "Nick Hespeler"
     ],
@@ -590,6 +598,10 @@
     [
       "Stefan Broß",
       "Tobias Holl"
+    ],
+    [
+      "Tobias Mader",
+      "Torben Mader"
     ]
   ]
 }

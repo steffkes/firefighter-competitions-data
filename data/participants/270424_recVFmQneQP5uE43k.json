@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 93
+      "amount": 75
     }
   ],
-  "count": 314,
+  "count": 350,
   "teams": [
     [
       "Achim Keller",
@@ -26,6 +26,10 @@
     [
       "Andreas Fischer",
       "Christian Kreit"
+    ],
+    [
+      "Andreas Hermann",
+      "Wolfgang Fähnle"
     ],
     [
       "Andreas Joos",
@@ -104,6 +108,10 @@
       "Eric Niebergall"
     ],
     [
+      "Bennet Schneider",
+      "Stella Stapff"
+    ],
+    [
       "Bernd Achstetter",
       "Nicolai Baumann"
     ],
@@ -122,6 +130,10 @@
     [
       "Catrin Klemm-Möhn",
       "Manuel Joachimsthaler"
+    ],
+    [
+      "Cedric Schulz",
+      "Sven Vogler"
     ],
     [
       "Celine Müller",
@@ -150,6 +162,10 @@
     [
       "Christian Krieg",
       "Lukas Henninger"
+    ],
+    [
+      "Christian Lörcher",
+      "Simon Kappel"
     ],
     [
       "Christian Maurer",
@@ -212,6 +228,10 @@
       "Simon Vogg"
     ],
     [
+      "Darius Schaude",
+      "Michael Pohle"
+    ],
+    [
       "David Niethammer",
       "Klaus Rinderknecht"
     ],
@@ -260,6 +280,10 @@
       "Maik Metzger"
     ],
     [
+      "Felix Kunz",
+      "Sven Meyer"
+    ],
+    [
       "Felix Meyer",
       "Mario Schäfer"
     ],
@@ -302,6 +326,10 @@
     [
       "Frank Strobel",
       "Steffen Haag"
+    ],
+    [
+      "Gerald Weber",
+      "Jochen Hirsch"
     ],
     [
       "Gerd Przechowski",
@@ -360,6 +388,14 @@
       "Michael Biehler"
     ],
     [
+      "Jarno Neß",
+      "Robin Winter"
+    ],
+    [
+      "Jens Kleinert",
+      "Tobias Haag"
+    ],
+    [
       "Jens Rybarczyk",
       "Robert Macieczyk"
     ],
@@ -386,6 +422,10 @@
     [
       "Julia Dawid",
       "Petra Koch"
+    ],
+    [
+      "Julia Klein",
+      "Michael Koch"
     ],
     [
       "Julia Wester",
@@ -416,6 +456,10 @@
       "Kalle Müller"
     ],
     [
+      "Jürgen Gans",
+      "Manuel Neuhäuser"
+    ],
+    [
       "Jürgen Sobisch",
       "Louis Sobisch"
     ],
@@ -432,12 +476,20 @@
       "Patrick Schaack"
     ],
     [
+      "Kevin Schmid",
+      "Michael Bott"
+    ],
+    [
       "Kevin Stauß",
       "Selina Leber"
     ],
     [
       "Klaus Hofmann",
       "Leo Hofmann"
+    ],
+    [
+      "Konrad Kröber",
+      "Thomas Monreal"
     ],
     [
       "Lea Weis",
@@ -472,6 +524,10 @@
       "Luca Rißler"
     ],
     [
+      "Luca Müller",
+      "Rick Sturm"
+    ],
+    [
       "Luca Zimmermann",
       "Martin Weber"
     ],
@@ -488,12 +544,20 @@
       "Steffen Gühring"
     ],
     [
+      "Magnus Kling",
+      "Mark Hermann"
+    ],
+    [
       "Manne Wäscher",
       "Markus Klink"
     ],
     [
       "Manuel Hildebrandt",
       "Matthias Scherzinger"
+    ],
+    [
+      "Marc Bopp",
+      "Philipp Rentschler"
     ],
     [
       "Marc Richter",
@@ -505,11 +569,19 @@
     ],
     [
       "Marcel Walter",
+      "Markus Händel"
+    ],
+    [
+      "Marcel Walter",
       "Tim Frey"
     ],
     [
       "Marcus Popp",
       "Michael Endres"
+    ],
+    [
+      "Maren Vogl",
+      "Philipp Müller"
     ],
     [
       "Mariella Fischer",

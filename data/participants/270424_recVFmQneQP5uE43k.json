@@ -2,11 +2,15 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 101
+      "amount": 93
     }
   ],
-  "count": 298,
+  "count": 314,
   "teams": [
+    [
+      "Achim Keller",
+      "Timo Püschner"
+    ],
     [
       "Alexander Neininger",
       "Sabrina Schmidt"
@@ -78,6 +82,10 @@
     [
       "Ben Zimmermann",
       "Konstantin Schmitt"
+    ],
+    [
+      "Benedict Moryn",
+      "Peter Wolfram"
     ],
     [
       "Benedikt Demond",
@@ -180,6 +188,10 @@
       "Katja Fuchs"
     ],
     [
+      "Corinna Kern",
+      "Tanja Kutzli"
+    ],
+    [
       "Damian Pyka",
       "Jasmin Bohun"
     ],
@@ -232,6 +244,10 @@
       "Sebastian Ehinger"
     ],
     [
+      "Fabian Schüehle",
+      "Markus Kieffer"
+    ],
+    [
       "Fabian Sätzler",
       "Max Seng"
     ],
@@ -278,6 +294,14 @@
     [
       "Florian Wirth",
       "Mark Winter"
+    ],
+    [
+      "Frank Grieger",
+      "Udo Unckrich"
+    ],
+    [
+      "Frank Strobel",
+      "Steffen Haag"
     ],
     [
       "Gerd Przechowski",
@@ -596,8 +620,16 @@
       "Wolfgang Buck"
     ],
     [
+      "Sebastian Hillebrecht",
+      "Steffen Merz"
+    ],
+    [
       "Stefan Broß",
       "Tobias Holl"
+    ],
+    [
+      "Timm Kramer",
+      "Timo Hoss"
     ],
     [
       "Tobias Mader",

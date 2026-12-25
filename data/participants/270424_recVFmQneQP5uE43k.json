@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 74
+      "amount": 71
     }
   ],
-  "count": 352,
+  "count": 358,
   "teams": [
     [
       "Achim Keller",
@@ -612,12 +612,20 @@
       "Theresa Schäfer"
     ],
     [
+      "Mathis Majstrak",
+      "Nils Sökeland"
+    ],
+    [
       "Matthias Hering",
       "Stefan Brand"
     ],
     [
       "Matthias Moore",
       "Oliver Schwanda"
+    ],
+    [
+      "Matz Becher",
+      "Uwe Haltmaier"
     ],
     [
       "Max Dürr",
@@ -654,6 +662,10 @@
     [
       "Nico Groß",
       "Silja Eilers"
+    ],
+    [
+      "Nico Kless",
+      "Timm Moser"
     ],
     [
       "Nicola Simon Knie",

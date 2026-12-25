@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 75
+      "amount": 74
     }
   ],
-  "count": 350,
+  "count": 352,
   "teams": [
     [
       "Achim Keller",
@@ -542,6 +542,10 @@
     [
       "Lukas Sauter",
       "Steffen Gühring"
+    ],
+    [
+      "Lukas Semle",
+      "Manuel Eisele"
     ],
     [
       "Magnus Kling",

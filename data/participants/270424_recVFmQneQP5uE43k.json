@@ -2,14 +2,18 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 71
+      "amount": 66
     }
   ],
-  "count": 358,
+  "count": 368,
   "teams": [
     [
       "Achim Keller",
       "Timo Püschner"
+    ],
+    [
+      "Alessandro Cicione",
+      "Manuel Rieß"
     ],
     [
       "Alexander Neininger",
@@ -204,6 +208,10 @@
       "Katja Fuchs"
     ],
     [
+      "Clemens Schultis",
+      "Raphael Stratz"
+    ],
+    [
       "Corinna Kern",
       "Tanja Kutzli"
     ],
@@ -242,6 +250,10 @@
     [
       "Dominik Brüstle",
       "Marc Sandforth"
+    ],
+    [
+      "Dominik Engisch",
+      "Markus Amann"
     ],
     [
       "Ela Bierler",
@@ -338,6 +350,10 @@
     [
       "Gerrit Heiden",
       "Jonas Mecke"
+    ],
+    [
+      "Guido Abele",
+      "Karl Heinz Winter"
     ],
     [
       "Hagen Scherer",
@@ -642,6 +658,10 @@
     [
       "Michael Fischer",
       "Michael Steurer"
+    ],
+    [
+      "Mike Allgeier",
+      "Ralf Allgeier"
     ],
     [
       "Mike Reif",

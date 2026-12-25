@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 66
+      "amount": 62
     }
   ],
-  "count": 368,
+  "count": 376,
   "teams": [
     [
       "Achim Keller",
@@ -96,6 +96,10 @@
       "Peter Wolfram"
     ],
     [
+      "Benedikt Butzer",
+      "Rudi Wengert"
+    ],
+    [
       "Benedikt Demond",
       "Christoph Baier"
     ],
@@ -110,6 +114,10 @@
     [
       "Benedikt Zimmermann",
       "Eric Niebergall"
+    ],
+    [
+      "Benjamin Hog",
+      "Jan Greber"
     ],
     [
       "Bennet Schneider",
@@ -572,6 +580,10 @@
       "Markus Klink"
     ],
     [
+      "Manuel Greber",
+      "Niklas Greber"
+    ],
+    [
       "Manuel Hildebrandt",
       "Matthias Scherzinger"
     ],
@@ -698,6 +710,10 @@
     [
       "Pascal Straub",
       "Sarah Masser"
+    ],
+    [
+      "Paul Meßner",
+      "Selina Hanakam"
     ],
     [
       "Paul Stöhr",

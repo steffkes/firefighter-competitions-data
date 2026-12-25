@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 10
+      "amount": 7
     }
   ],
-  "count": 356,
+  "count": 366,
   "teams": [
     [
       "Adrian Lange",
@@ -164,6 +164,10 @@
       "Frank Wiesmann"
     ],
     [
+      "Christian Stenzel",
+      "Kevin Schmidt"
+    ],
+    [
       "Christian Windel",
       "Mathias Siebold"
     ],
@@ -218,6 +222,14 @@
     [
       "Daniel Kraus",
       "Tobias Junge"
+    ],
+    [
+      "Daniel Matthey",
+      "Oliver Ellinger"
+    ],
+    [
+      "Daniel Prinz",
+      "Silvio Wick"
     ],
     [
       "Daniel Tischer",
@@ -624,6 +636,10 @@
       "Patrick Kreß"
     ],
     [
+      "Michael Fischer",
+      "Michael Steurer"
+    ],
+    [
       "Michele Schammer",
       "Tobias Fröhlich"
     ],
@@ -710,6 +726,10 @@
     [
       "Schuler Manuel",
       "Steffen Schaefer"
+    ],
+    [
+      "Stefan Schulze",
+      "Theodor Schmidt"
     ],
     [
       "Steven Körber",

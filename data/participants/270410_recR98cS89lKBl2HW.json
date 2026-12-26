@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 5
+      "amount": 4
     }
   ],
-  "count": 374,
+  "count": 376,
   "teams": [
     [
       "Adrian Lange",
@@ -458,6 +458,10 @@
     [
       "Jonas Fritzlar",
       "Moritz Bauer"
+    ],
+    [
+      "Jonas Ihme",
+      "Sascha Falley"
     ],
     [
       "Jonathan Nüdling",

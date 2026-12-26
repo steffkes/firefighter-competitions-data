@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 59
+      "amount": 51
     }
   ],
-  "count": 382,
+  "count": 398,
   "teams": [
     [
       "Achim Keller",
@@ -256,6 +256,14 @@
       "Klaus Rinderknecht"
     ],
     [
+      "David Stilper",
+      "Laura Wiench"
+    ],
+    [
+      "David Stilper",
+      "Matthias Weickmann"
+    ],
+    [
       "Dennis Baumann",
       "Johannes Ernst"
     ],
@@ -276,12 +284,24 @@
       "Fabian Löffelhardt"
     ],
     [
+      "Enrico Kohl",
+      "Matthias Weickmann"
+    ],
+    [
+      "Enrico Kohl",
+      "Nicole Tuchbreiter"
+    ],
+    [
       "Fabian Bürg",
       "Jochen Mink"
     ],
     [
       "Fabian Missfelder",
       "Juliane Ruf"
+    ],
+    [
+      "Fabian Persinger",
+      "Jens Bofinger"
     ],
     [
       "Fabian Schuhwerk",
@@ -414,6 +434,10 @@
     [
       "Jannik Merling",
       "Michael Biehler"
+    ],
+    [
+      "Jannis Heider",
+      "Simon Ommert"
     ],
     [
       "Jarno Neß",
@@ -640,6 +664,10 @@
       "Nico Bentele"
     ],
     [
+      "Martin Fendrich",
+      "Stefan Schellhammer"
+    ],
+    [
       "Martin Köberle",
       "Nick Hespeler"
     ],
@@ -658,6 +686,10 @@
     [
       "Matthias Moore",
       "Oliver Schwanda"
+    ],
+    [
+      "Matthias Weickmann",
+      "Nicole Tuchbreiter"
     ],
     [
       "Matz Becher",

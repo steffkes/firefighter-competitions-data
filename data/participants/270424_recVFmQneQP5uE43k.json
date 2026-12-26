@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 61
+      "amount": 59
     }
   ],
-  "count": 378,
+  "count": 382,
   "teams": [
     [
       "Achim Keller",
@@ -504,6 +504,10 @@
       "Patrick Schaack"
     ],
     [
+      "Kevin Leopold",
+      "Steven Leopold"
+    ],
+    [
       "Kevin Schmid",
       "Michael Bott"
     ],
@@ -758,6 +762,10 @@
     [
       "Timm Kramer",
       "Timo Hoss"
+    ],
+    [
+      "Timo Haungs",
+      "Timo Seifermann"
     ],
     [
       "Tobias Mader",

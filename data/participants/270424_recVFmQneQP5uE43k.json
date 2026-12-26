@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 62
+      "amount": 61
     }
   ],
-  "count": 376,
+  "count": 378,
   "teams": [
     [
       "Achim Keller",
@@ -26,6 +26,10 @@
     [
       "Andreas Bezikofer",
       "Markus Moser"
+    ],
+    [
+      "Andreas Butzer",
+      "Leon Scheidhauer"
     ],
     [
       "Andreas Fischer",

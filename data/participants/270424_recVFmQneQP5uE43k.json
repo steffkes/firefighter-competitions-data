@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 51
+      "amount": 42
     }
   ],
-  "count": 398,
+  "count": 416,
   "teams": [
     [
       "Achim Keller",
@@ -124,12 +124,24 @@
       "Jan Greber"
     ],
     [
+      "Benjamin Weber",
+      "Ralph Schuster"
+    ],
+    [
+      "Benjamin Weber",
+      "Ralph Schuster"
+    ],
+    [
       "Bennet Schneider",
       "Stella Stapff"
     ],
     [
       "Bernd Achstetter",
       "Nicolai Baumann"
+    ],
+    [
+      "Björn Hug",
+      "Sven Kieferle"
     ],
     [
       "Calvin Haug",
@@ -158,6 +170,10 @@
     [
       "Christian Fleschhut",
       "Christian Kreit"
+    ],
+    [
+      "Christian Fuchshofen",
+      "Rebecca Willems"
     ],
     [
       "Christian Harnischmacher",
@@ -216,6 +232,10 @@
       "Felix Pilger"
     ],
     [
+      "Christoph Maier",
+      "Philipp Weißhaar"
+    ],
+    [
       "Christopher Hauser",
       "Katja Fuchs"
     ],
@@ -246,6 +266,10 @@
     [
       "Daniel Vogg",
       "Simon Vogg"
+    ],
+    [
+      "Daniela Schweizer",
+      "Nico Ströbele"
     ],
     [
       "Darius Schaude",
@@ -504,6 +528,10 @@
       "Stefan Swoboda"
     ],
     [
+      "Justus Schubert",
+      "Robert Ruff"
+    ],
+    [
       "Jörg Weimer",
       "Kalle Müller"
     ],
@@ -542,6 +570,10 @@
     [
       "Klaus Hofmann",
       "Leo Hofmann"
+    ],
+    [
+      "Klaus Seifermann",
+      "Michael Schnurr"
     ],
     [
       "Konrad Kröber",
@@ -742,6 +774,10 @@
     [
       "Nicola Simon Knie",
       "Nicole Greber"
+    ],
+    [
+      "Niklas Steinhilper",
+      "Silas Häußermann"
     ],
     [
       "Nils Rick",

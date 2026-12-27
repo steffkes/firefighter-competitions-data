@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 42
+      "amount": 40
     }
   ],
-  "count": 416,
+  "count": 420,
   "teams": [
     [
       "Achim Keller",
@@ -22,6 +22,10 @@
     [
       "Andi Reiner",
       "Dominic Evers"
+    ],
+    [
+      "Andreas Acker",
+      "Florian Feuerbacher"
     ],
     [
       "Andreas Bezikofer",
@@ -550,6 +554,10 @@
     [
       "Kai Jäckh",
       "Linus Kerzel"
+    ],
+    [
+      "Kai Weisenborn",
+      "Matthias Stockinger"
     ],
     [
       "Kerstin Schaack",

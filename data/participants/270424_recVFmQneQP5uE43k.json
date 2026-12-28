@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 40
+      "amount": 38
     }
   ],
-  "count": 420,
+  "count": 424,
   "teams": [
     [
       "Achim Keller",
@@ -234,6 +234,10 @@
     [
       "Christoph Brucks",
       "Felix Pilger"
+    ],
+    [
+      "Christoph Groß",
+      "Philipp Großmann"
     ],
     [
       "Christoph Maier",
@@ -566,6 +570,10 @@
     [
       "Kevin Leopold",
       "Steven Leopold"
+    ],
+    [
+      "Kevin Rönn",
+      "Tarik Lazer"
     ],
     [
       "Kevin Schmid",

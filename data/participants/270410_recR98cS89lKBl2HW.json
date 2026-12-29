@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 4
+      "amount": 3
     }
   ],
-  "count": 378,
+  "count": 382,
   "teams": [
     [
       "Adrian Lange",
@@ -38,6 +38,10 @@
     [
       "Andreas Bezikofer",
       "Markus Moser"
+    ],
+    [
+      "Andreas Deist",
+      "Matthias Sömmer"
     ],
     [
       "Andreas Engelhardt",
@@ -578,6 +582,10 @@
     [
       "Manfred Sommerauer",
       "Marco Henkel"
+    ],
+    [
+      "Mara Schönrock",
+      "Renée Stein"
     ],
     [
       "Marcel Huck",

@@ -1,7 +1,11 @@
 {
   "competition_id": "recfoHPD02dT7NO73",
-  "slots": [],
-  "count": 98,
+  "slots": [
+    {
+      "amount": 7
+    }
+  ],
+  "count": 99,
   "teams": [
     [
       "Achim Gekeler"
@@ -89,6 +93,9 @@
     ],
     [
       "Florian Menklein"
+    ],
+    [
+      "Florian Müller"
     ],
     [
       "Florian Richter"

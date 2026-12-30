@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 34
+      "amount": 31
     }
   ],
-  "count": 432,
+  "count": 438,
   "teams": [
     [
       "Achim Keller",
@@ -316,8 +316,16 @@
       "Markus Amann"
     ],
     [
+      "Dorothea Walter",
+      "Jörg Bogenschütz"
+    ],
+    [
       "Ela Bierler",
       "Theresa Eules"
+    ],
+    [
+      "Ellen Fackler",
+      "Vito Zimmermann"
     ],
     [
       "Emil Zechel",
@@ -714,6 +722,10 @@
     [
       "Markus Mezger",
       "Simon Mezger"
+    ],
+    [
+      "Markus Rebstock",
+      "Sascha Marquardt"
     ],
     [
       "Martim Blepp",

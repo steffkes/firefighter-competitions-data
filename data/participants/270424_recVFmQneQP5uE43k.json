@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 31
+      "amount": 30
     }
   ],
-  "count": 438,
+  "count": 440,
   "teams": [
     [
       "Achim Keller",
@@ -854,6 +854,10 @@
     [
       "Robert Stadler",
       "Sven Maute"
+    ],
+    [
+      "Samantha Dreher",
+      "Tobias Ziegler"
     ],
     [
       "Sascha Müller",

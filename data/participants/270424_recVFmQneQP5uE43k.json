@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 30
+      "amount": 28
     }
   ],
-  "count": 440,
+  "count": 444,
   "teams": [
     [
       "Achim Keller",
@@ -856,6 +856,10 @@
       "Sven Maute"
     ],
     [
+      "Robin Holschuh",
+      "Tobi Heldmann"
+    ],
+    [
       "Samantha Dreher",
       "Tobias Ziegler"
     ],
@@ -886,6 +890,10 @@
     [
       "Tobias Mader",
       "Torben Mader"
+    ],
+    [
+      "Tobias Rentschler",
+      "Yvonne Huber"
     ]
   ]
 }

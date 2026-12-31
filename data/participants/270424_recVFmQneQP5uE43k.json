@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 28
+      "amount": 25
     }
   ],
-  "count": 444,
+  "count": 450,
   "teams": [
     [
       "Achim Keller",
@@ -58,6 +58,10 @@
     [
       "Andreas Schäch",
       "Markus Unkel"
+    ],
+    [
+      "Andreas Schätzle",
+      "Benjamin Fehrenbach"
     ],
     [
       "Andreas Wilhelm",
@@ -278,6 +282,10 @@
     [
       "Daniel Rapp",
       "Johannes Kammerer"
+    ],
+    [
+      "Daniel Schmidt",
+      "Marc Bundschuss"
     ],
     [
       "Daniel Vogg",
@@ -738,6 +746,10 @@
     [
       "Martin Köberle",
       "Nick Hespeler"
+    ],
+    [
+      "Marvin Kipp",
+      "Michael Jerger"
     ],
     [
       "Mathias Hepting",

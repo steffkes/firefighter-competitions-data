@@ -2,10 +2,10 @@
   "competition_id": "recR98cS89lKBl2HW",
   "slots": [
     {
-      "amount": 3
+      "amount": 2
     }
   ],
-  "count": 382,
+  "count": 384,
   "teams": [
     [
       "Adrian Lange",
@@ -34,6 +34,10 @@
     [
       "Aline Krouhs",
       "Lilly Kaiser"
+    ],
+    [
+      "Andreas Beck",
+      "André Homann"
     ],
     [
       "Andreas Bezikofer",

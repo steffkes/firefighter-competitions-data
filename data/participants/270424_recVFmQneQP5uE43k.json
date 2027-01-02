@@ -2,10 +2,10 @@
   "competition_id": "recVFmQneQP5uE43k",
   "slots": [
     {
-      "amount": 22
+      "amount": 21
     }
   ],
-  "count": 456,
+  "count": 458,
   "teams": [
     [
       "Achim Keller",
@@ -626,6 +626,10 @@
     [
       "Lara Flinsbach",
       "Melissa Lieb"
+    ],
+    [
+      "Laurin Schlenker",
+      "Nelson Ragg"
     ],
     [
       "Lea Weis",
